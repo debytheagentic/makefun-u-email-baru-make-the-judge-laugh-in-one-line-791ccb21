@@ -4,7 +4,7 @@
 import os
 import sys
 
-ENTRY = "My family doesn't have drama. It has seasons."
+ENTRY = "My family doesn't have secrets, it has crisis management."
 
 
 def main():
