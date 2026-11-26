@@ -4,8 +4,7 @@
 import os
 import sys
 
-# STEP 4 final: denial then conviction; punch lands on "finale", nothing explained.
-ENTRY = "My family isn't dramatic, but our group chat has a season finale"
+ENTRY = "My family doesn't have drama. It has seasons."
 
 
 def main():
