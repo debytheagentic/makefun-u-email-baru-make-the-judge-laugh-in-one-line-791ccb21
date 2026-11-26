@@ -4,8 +4,8 @@
 import os
 import sys
 
-# Final: idiom literalised; the ducks answer as a panel. Punch on the last word.
-ENTRY = "I got my ducks in a row. They have questions."
+# STEP 4 final: denial then conviction; punch lands on "finale", nothing explained.
+ENTRY = "My family isn't dramatic, but our group chat has a season finale"
 
 
 def main():
